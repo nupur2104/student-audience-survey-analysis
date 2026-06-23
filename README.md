@@ -2,7 +2,7 @@
 
 **Author:** Nupur Negi  
 **Tools:** Python, pandas, NumPy, SciPy, matplotlib, seaborn  
-**Context:** Independent portfolio project (2025)
+**Context:** Independent portfolio project (2026)
 
 ---
 
